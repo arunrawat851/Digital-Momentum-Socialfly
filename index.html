@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Momentum Socialfly — Stunning Digital Growth Partner</title>
+  <meta name="description" content="India's premium digital agency: Website Designing, SEO (On-Page, Off-Page, Technical, Local), Social Media, Graphic Design, Content Creation, Tech Support & Dev Support. Skyrocket your brand with us."/>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#6d28d9',       // vibrant purple
+            'primary-dark': '#5b21b6',
+            'primary-light': '#a78bfa',
+            'bg-dark': '#0f071e',
+            'glass': 'rgba(30, 20, 60, 0.45)',
+            'accent-glow': 'rgba(109,40,217,0.4)',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Clash Display', 'Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-glow': 'pulseGlow 4s ease-in-out infinite',
+            'float-slow': 'float 12s ease-in-out infinite',
+          },
+          keyframes: {
+            pulseGlow: {
+              '0%, 100%': { boxShadow: '0 0 20px rgba(109,40,217,0.3)' },
+              '50%': { boxShadow: '0 0 60px rgba(109,40,217,0.7), 0 0 100px rgba(109,40,217,0.4)' },
+            },
+            float: {
+              '0%,100%': { transform: 'translateY(0) rotate(0deg)' },
+              '50%': { transform: 'translateY(-25px) rotate(3deg)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Clash+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+    body { background: linear-gradient(to bottom, #0f071e, #05030f); }
+    .glass { 
+      background: linear-gradient(145deg, rgba(30,20,60,0.5), rgba(10,5,30,0.4));
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(109,40,217,0.25);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    }
+    .magnetic { transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    .glow-hover:hover { animation: pulseGlow 2s infinite alternate; }
+    .cursor-glow {
+      position: fixed;
+      pointer-events: none;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(109,40,217,0.12) 0%, transparent 70%);
+      transform: translate(-50%, -50%);
+      z-index: -1;
+      transition: opacity 0.4s;
+    }
+  </style>
+</head>
+<body class="text-gray-100 font-sans antialiased selection:bg-primary/40 selection:text-white overflow-x-hidden">
+
+  <!-- Cursor Glow Effect -->
+  <div class="cursor-glow fixed top-0 left-0 pointer-events-none z-0" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 py-5 bg-bg-dark/70 backdrop-blur-xl border-b border-primary/20">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <a href="#" class="text-3xl font-display font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-primary">
+        Digital Momentum
+      </a>
+
+      <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest font-medium">
+        <a href="#home" class="hover:text-primary-light transition">Home</a>
+        <a href="#services" class="hover:text-primary-light transition">Services</a>
+        <a href="#why-us" class="hover:text-primary-light transition">Why Us</a>
+        <a href="#blog" class="hover:text-primary-light transition">Blog</a>
+        <a href="#contact" class="hover:text-primary-light transition">Contact</a>
+      </div>
+
+      <button class="md:hidden text-3xl">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen flex items-center pt-24 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-bg-dark pointer-events-none"></div>
+    
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="max-w-5xl mx-auto text-center">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-display font-extrabold leading-tight mb-8 bg-clip-text text-transparent bg-gradient-to-br from-white via-primary-light to-primary animate-pulse-glow" data-aos="fade-up">
+          Ignite Your Digital Momentum Socialfly
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto mb-12 leading-relaxed" data-aos="fade-up" data-aos-delay="200">
+          Premium Digital Agency — Website Designing • All Types SEO • Social Media • Graphic Design • Content • Tech & Dev Support — We build brands that dominate.
+        </p>
+        <div class="flex flex-wrap justify-center gap-6" data-aos="fade-up" data-aos-delay="400">
+          <a href="#contact" class="px-12 py-6 bg-gradient-to-r from-primary to-primary-dark hover:from-primary-dark hover:to-primary text-white font-bold text-xl rounded-full shadow-2xl shadow-primary/50 hover:shadow-primary/70 transition-all duration-500 magnetic glow-hover">
+            Get Your Free Audit Now
+          </a>
+          <a href="#services" class="px-12 py-6 border-2 border-primary/60 hover:border-primary-light text-white font-bold text-xl rounded-full transition-all duration-500 magnetic">
+            Explore Services
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating elements -->
+    <div class="absolute top-1/4 left-10 animate-float-slow opacity-40 hidden lg:block">
+      <div class="glass px-8 py-4 rounded-2xl text-lg font-medium">SEO Mastery</div>
+    </div>
+    <div class="absolute bottom-1/4 right-10 animate-float-slow opacity-40 hidden lg:block" style="animation-delay:3s">
+      <div class="glass px-8 py-4 rounded-2xl text-lg font-medium">Stunning Websites</div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-32 relative">
+    <div class="container mx-auto px-6">
+      <h2 class="text-5xl md:text-7xl font-display font-bold text-center mb-20 bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-primary" data-aos="fade-up">
+        Our Power-Packed Services
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service Card 1 -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Website Designing</h3>
+          <p class="text-gray-300 mb-4">Custom, high-conversion, mobile-first websites that look stunning and load blazing fast.</p>
+          <ul class="text-gray-400 space-y-2">
+            <li>• UI/UX Design</li>
+            <li>• WordPress / Custom</li>
+            <li>• E-commerce Stores</li>
+            <li>• Landing Pages</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">On-Page SEO</h3>
+          <p class="text-gray-300 mb-4">Optimize every element on your site for maximum search visibility and user experience.</p>
+          <ul class="text-gray-400 space-y-2">
+            <li>• Keyword Optimization</li>
+            <li>• Meta Tags & Schema</li>
+            <li>• Internal Linking</li>
+            <li>• Speed & Core Web Vitals</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Off-Page SEO</h3>
+          <p class="text-gray-300 mb-4">Build powerful backlinks and authority to rank higher and dominate your niche.</p>
+          <ul class="text-gray-400 space-y-2">
+            <li>• Guest Posting</li>
+            <li>• Link Building</li>
+            <li>• Brand Mentions</li>
+            <li>• Directory Submissions</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Technical SEO</h3>
+          <p class="text-gray-300 mb-4">Fix crawl errors, site architecture, mobile usability — make Google love your site.</p>
+          <ul class="text-gray-400 space-y-2">
+            <li>• Crawl & Index Fixes</li>
+            <li>• HTTPS & Security</li>
+            <li>• Structured Data</li>
+            <li>• Log File Analysis</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="400">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Local SEO</h3>
+          <p class="text-gray-300 mb-4">Dominate Google Maps & local pack — perfect for businesses in India.</p>
+          <ul class="text-gray-400 space-y-2">
+            <li>• Google Business Profile</li>
+            <li>• Local Citations</li>
+            <li>• Reviews Management</li>
+            <li>• Geo-targeted Content</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="500">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Graphic Designing</h3>
+          <p class="text-gray-300 mb-4">Eye-catching visuals — logos, social posts, banners, branding kits.</p>
+          <ul class="text-gray-400 space-y-2">
+            <li>• Logo & Branding</li>
+            <li>• Social Media Graphics</li>
+            <li>• UI Elements</li>
+            <li>• Print & Digital Ads</li>
+          </ul>
+        </div>
+
+        <!-- Additional Services -->
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Content Creation</h3>
+          <p class="text-gray-300">SEO-optimized blogs, copywriting, video scripts, captions — content that converts.</p>
+        </div>
+
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Social Media Management</h3>
+          <p class="text-gray-300">Strategy, posting, engagement, ads — grow your audience organically & paid.</p>
+        </div>
+
+        <div class="glass p-10 rounded-3xl hover:scale-105 transition-all duration-500 group magnetic glow-hover" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-3xl font-bold mb-6 text-primary-light group-hover:text-white transition">Tech & Dev Support</h3>
+          <p class="text-gray-300">Website maintenance, bug fixes, speed optimization, custom development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section id="why-us" class="py-32 bg-gradient-to-b from-bg-dark to-black/60">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-7xl font-display font-bold mb-16 bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-primary" data-aos="fade-up">
+        Why Brands Choose Digital Momentum
+      </h2>
+      <div class="grid md:grid-cols-3 gap-12 max-w-5xl mx-auto">
+        <div data-aos="zoom-in">
+          <div class="text-6xl mb-6 text-primary">100+</div>
+          <p class="text-xl">Projects Delivered</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="100">
+          <div class="text-6xl mb-6 text-primary">40%</div>
+          <p class="text-xl">Average ROI Boost</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="200">
+          <div class="text-6xl mb-6 text-primary">24/7</div>
+          <p class="text-xl">Support & Delivery</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Teaser -->
+  <section id="blog" class="py-32">
+    <div class="container mx-auto px-6">
+      <h2 class="text-5xl md:text-7xl font-display font-bold text-center mb-20 bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-primary" data-aos="fade-up">
+        Latest Insights & Tips
+      </h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="glass rounded-3xl overflow-hidden hover:scale-105 transition-all duration-500 magnetic" data-aos="fade-up">
+          <div class="h-64 bg-gradient-to-br from-primary/30 to-primary-dark/30 flex items-center justify-center text-2xl font-bold">SEO Trends 2026</div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-4">Top SEO Strategies for 2026</h3>
+            <p class="text-gray-400 mb-4">AI, voice search, Core Web Vitals — what really works now.</p>
+            <a href="#" class="text-primary-light hover:text-white">Read More →</a>
+          </div>
+        </div>
+        <!-- Add 2 more blog cards similarly -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="py-32 relative">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-7xl font-display font-bold mb-10 bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-primary" data-aos="fade-up">
+        Ready to Skyrocket Your Brand?
+      </h2>
+      <p class="text-2xl text-gray-300 mb-12 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+        Let's discuss your project — free consultation + full site audit.
+      </p>
+      <a href="mailto:hello@digitalmomentum.in" class="inline-block px-16 py-8 bg-gradient-to-r from-primary to-primary-dark hover:from-primary-dark hover:to-primary text-white text-3xl font-bold rounded-full shadow-2xl shadow-primary/60 hover:shadow-primary/90 transition-all duration-700 magnetic glow-hover" data-aos="zoom-in" data-aos-delay="300">
+        hello@digitalmomentum.in
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-20 border-t border-primary/20 bg-black/40">
+    <div class="container mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-12">
+        <div>
+          <h4 class="text-2xl font-display font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-primary">Digital Momentum</h4>
+          <p class="text-gray-400">Your growth partner in digital excellence.</p>
+        </div>
+
+        <div>
+          <h5 class="text-xl font-bold mb-6">Quick Links</h5>
+          <ul class="space-y-3 text-gray-400">
+            <li><a href="#home" class="hover:text-primary-light">Home</a></li>
+            <li><a href="#services" class="hover:text-primary-light">Services</a></li>
+            <li><a href="#why-us" class="hover:text-primary-light">Why Us</a></li>
+            <li><a href="#blog" class="hover:text-primary-light">Blog</a></li>
+            <li><a href="#contact" class="hover:text-primary-light">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="text-xl font-bold mb-6">Services</h5>
+          <ul class="space-y-3 text-gray-400">
+            <li>Website Designing</li>
+            <li>All SEO Services</li>
+            <li>Graphic Designing</li>
+            <li>Content Creation</li>
+            <li>Social Media</li>
+            <li>Tech Support</li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="text-xl font-bold mb-6">Contact</h5>
+          <p class="text-gray-400">Uttar Pradesh, India</p>
+          <p class="text-gray-400 mt-2">hello@digitalmomentum.in</p>
+          <p class="text-gray-400 mt-1">+91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-16 text-gray-500 text-sm">
+        © 2026 Digital Momentum Socialfly — All Rights Reserved | Crafted with Passion & Precision
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    // Magnetic effect
+    document.querySelectorAll('.magnetic').forEach(el => {
+      el.addEventListener('mousemove', e => {
+        const rect = el.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        el.style.transform = `translate(${x * 0.3}px, ${y * 0.3}px)`;
+      });
+      el.addEventListener('mouseleave', () => el.style.transform = 'translate(0,0)');
+    });
+
+    // Cursor glow follow
+    const glow = document.getElementById('cursorGlow');
+    document.addEventListener('mousemove', e => {
+      glow.style.left = e.clientX + 'px';
+      glow.style.top = e.clientY + 'px';
+    });
+  </script>
+</body>
+</html>
